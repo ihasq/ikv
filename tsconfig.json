@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "esnext",
+    "strict": true,
+    "moduleResolution": "node",
+    "composite": true,
+    "declarationMap": false,
+    "baseUrl": "./",
+    "rootDir": "./",
+    "noUnusedLocals": true,
+    "sourceMap": false,
+    "alwaysStrict": true,
+    "declaration": true,
+    "allowSyntheticDefaultImports": true,
+    "lib": ["esnext", "dom"],
+    "tsBuildInfoFile": "./.ts-tmp/.src.tsbuildinfo",
+    "declarationDir": "./dist",
+    "composite": true
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "ikv",
+  "version": "0.0.0",
+  "description": "IKV = IndexedKV = IndexedDB as Key-Value Store",
+  "keywords": [
+    "idb"
+  ],
+  "homepage": "https://github.com/ihasq/ikv#readme",
+  "bugs": {
+    "url": "https://github.com/ihasq/ikv/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ihasq/ikv.git"
+  },
+  "license": "MIT",
+  "author": "ihasq",
+  "type": "module",
+  "main": "mod.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
